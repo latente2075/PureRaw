@@ -4,7 +4,7 @@ Extract the **pure channels of a camera's Bayer mosaic** from a RAW file, with n
 
 By [Latente](https://www.latente.it) · [Italiano](#italiano)
 
-<!-- Add a screenshot here: ![screenshot](docs/screenshot.png) -->
+![PureRaw preview](PureRaw.png)
 
 ## What it does
 
@@ -146,4 +146,4 @@ Il risultato è `dist\PureRaw.exe`. Lo spec incluso usa una build a finestra sin
 
 ## Licenza
 
-_Da scegliere._
+CC0 1.0 Universal
